@@ -1,0 +1,11 @@
+[package]
+name = "markdown-parser"
+version = "0.1.0"
+authors = ["Junseop Weon <weonjs2129@gamil.com>"]
+edition = "2024"
+license = "Apache-2.0"
+homepage = "https://github.com/inggull/markdown-parser-rs"
+description = "A Markdown parser"
+
+[dependencies]
+giallo = { version = "0.4", features = ["dump"] }
