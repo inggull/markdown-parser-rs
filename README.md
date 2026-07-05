@@ -31,9 +31,11 @@
 ## Example
 
 ```rust
+use std::io::Write;
+
 const THEME: &str = "one-dark-pro";
 const PREFIX: &str = "g-";
-const LINE_NUMBER: bool = true;
+const LINE_NUMBER: bool = false;
 
 fn main() {
     let highlighter = markdown_parser::Highlighter::build(THEME, PREFIX, LINE_NUMBER)?;
